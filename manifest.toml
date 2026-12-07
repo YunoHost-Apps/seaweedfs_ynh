@@ -5,7 +5,7 @@ name = "SeaweedFS"
 description.en = "Versatile and efficient storage system"
 description.fr = "Système de stockage polyvalent et efficace"
 
-version = "4.56~ynh1"
+version = "4.57~ynh1"
 
 maintainers = ["otm33GH"]
 
@@ -59,10 +59,10 @@ ram.runtime = "200M"
 
     [resources.sources.main]
     in_subdir = false
-    amd64.url = "https://github.com/seaweedfs/seaweedfs/releases/download/4.56/linux_amd64.tar.gz"
-    amd64.sha256 = "a8e88eddf8d3d11bcc1ed9da13f005a62f30d2c960d0f33e1ad1c34642223a77"
-    arm64.url = "https://github.com/seaweedfs/seaweedfs/releases/download/4.56/linux_arm64.tar.gz"
-    arm64.sha256 = "34b9eaada26c42c73de8a76c12810ceede0803ac9afb608c9beca83a53fb032e"
+    amd64.url = "https://github.com/seaweedfs/seaweedfs/releases/download/4.57/linux_amd64.tar.gz"
+    amd64.sha256 = "e20d33496bb982551add00186127794731c61933f49d50e3c37ffbc80853cee9"
+    arm64.url = "https://github.com/seaweedfs/seaweedfs/releases/download/4.57/linux_arm64.tar.gz"
+    arm64.sha256 = "3e6782a90b68980b074bff6c335fbd900c29ef0c511331a65f3579170daf04a8"
 
     autoupdate.asset.amd64 = "linux_amd64.tar.gz"
     autoupdate.asset.arm64 = "linux_arm64.tar.gz"
